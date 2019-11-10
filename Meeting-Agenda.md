@@ -1,1 +1,1 @@
-meeting agenda's are here
+[meeting agenda](https://github.com/SABBIRH655/CSE327/blob/master/Meeting%20Agenda%202.pdf)
